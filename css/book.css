@@ -1,0 +1,279 @@
+.livro-miniatura {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    width: calc(var(--book-width) / 6);
+    height: calc(var(--book-height) / 6);
+    cursor: pointer;
+    transition: transform var(--transition-duration) var(--transition-timing), box-shadow 0.5s ease;
+    z-index: 1001;
+    background-color: var(--color-cover);
+    border-radius: var(--border-radius);
+    box-shadow: 5px 5px 15px var(--shadow-heavy);
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 200px;
+    opacity: 0;
+    visibility: hidden;
+}
+
+
+.livro-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.livro-modal.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.fechar-livro-modal {
+    position: absolute;
+    top: 2rem;
+    right: 3rem;
+    color: #fff;
+    font-size: 4rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color var(--transition-fast) ease;
+    z-index: 1000;
+}
+
+.fechar-livro-modal:hover {
+    color: var(--color-close-btn);
+}
+
+
+.livro-container {
+    position: relative;
+    width: var(--book-width);
+    height: var(--book-height);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+}
+
+
+.livro-pagina {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-paper);
+    padding: 3rem 3.5rem;
+    z-index: 100;
+    border-radius: var(--border-radius);
+    box-shadow: inset 0 0 25px var(--shadow-inset);
+    overflow: auto;
+}
+
+.livro-pagina.hidden {
+    visibility: hidden;
+    opacity: 0;
+}
+
+
+.capa-frontal,
+.capa-traseira {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    border-radius: var(--border-radius);
+    z-index: 999;
+    padding: 3rem 3.5rem;
+    box-sizing: border-box;
+}
+
+.capa-frontal {
+    background: linear-gradient(135deg, #4d3a2b 0%, var(--color-cover) 60%, var(--color-cover-dark) 100%);
+    color: #f5f5dc;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8);
+}
+
+.capa-traseira {
+    background: var(--color-cover);
+    color: #e0d9cc;
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.8);
+}
+
+.livro-conteudo {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Georgia', serif;
+    box-sizing: border-box;
+    text-align: initial;
+}
+
+
+.capa-frontal .livro-conteudo {
+    justify-content: space-between;
+    text-align: center;
+}
+
+.titulo-livro {
+    font-size: 2.5rem;
+    color: #f5f5dc;
+    line-height: 1.2;
+    margin-bottom: auto;
+}
+
+.subtitulo-livro {
+    font-size: 1.6rem;
+    margin-top: auto;
+    color: #f5f5dc;
+    line-height: 1.3;
+}
+
+
+.capa-traseira .livro-conteudo {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    gap: 1.5rem;
+}
+
+.capa-traseira .livro-conteudo .autor-bio {
+    font-family: 'Garamond', 'Times New Roman', serif;
+    font-size: clamp(1rem, 1.5vw, 1.5rem);
+    line-height: 1.6;
+    text-align: center;
+    color: #e0d9cc;
+    text-indent: 0;
+}
+
+
+.pagina-titulo {
+    font-size: 1.9rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-text);
+    text-align: center;
+    width: 100%;
+}
+
+
+.sub-pagina-titulo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.lista-sumario {
+    list-style-type: disc;
+    padding-left: 20px;
+    width: 100%;
+    text-align: left;
+}
+
+.lista-sumario li {
+    color: var(--color-text);
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.livro-pagina p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: var(--color-text);
+    margin-bottom: 1.2rem;
+    text-indent: 2em;
+    text-align: justify;
+}
+
+.livro-pagina p:first-letter {
+    font-size: 2.3rem;
+    font-weight: bold;
+    line-height: 1;
+    margin-right: 0.1em;
+    color: var(--color-text); 
+    font-family: 'Georgia', serif;
+}
+
+.lista-competencias {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 2rem;
+    text-align: center;
+    width: 100%;
+}
+
+.lista-competencias li {
+    color: var(--color-text);
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+}
+
+
+.pagina-numero {
+    left: 50%;
+    transform: translateX(-50%);
+    color: #55483d;
+    font-size: 0.9rem;
+    font-family: 'Georgia', serif;
+    z-index: 150;
+    margin-top: auto;
+}
+
+
+.livro-navegacao {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    padding: 1rem 1.2rem;
+    font-size: 2.5rem;
+    cursor: pointer;
+    z-index: 500;
+    border-radius: 50%;
+    transition: all var(--transition-fast) ease;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.livro-navegacao.anterior {
+    left: 2rem;
+}
+
+.livro-navegacao.proximo {
+    right: 2rem;
+}
+
+.livro-navegacao:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.destaque {
+    color: var(--color-primary); 
+    font-weight: bold;
+}
+
+.lista-competencias li strong {
+    color: var(--color-text); 
+}

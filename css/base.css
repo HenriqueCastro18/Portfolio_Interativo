@@ -1,0 +1,65 @@
+:root {
+    --cor-fundo-geral: #000;
+    --cor-fundo-aceso-suave: #28251e;
+    --cor-interruptor-quadro: #c2c2c27c;
+    --cor-interruptor-botao: #c2c2c2b9;
+    --cor-luz-apagada: #222;
+    --cor-luz-acesa: #ffdd88;
+    
+    --sombra-luz-acesa:
+        0 0 10px 5px var(--cor-luz-acesa),
+        0 0 40px 20px rgba(255, 221, 136, 0.7),
+        0 0 100px 50px rgba(255, 221, 136, 0.4),
+        0 0 300px 150px rgba(255, 221, 136, 0.2),
+        0 0 500px 250px rgba(255, 221, 136, 0.1);
+    
+    --light-object-main-color: #fffae8;
+    --light-object-source-color: #ffcc00;
+    --light-object-glow-color: rgba(255, 204, 0, 0.7);
+    
+    --tamanho-brilho-vela: 100px;
+    --cor-lampiao-metal: #555;
+    --cor-lampiao-vidro: rgba(255, 255, 255, 0.1);
+    --cor-lampiao-brilho: rgba(255, 221, 136, 0.8);
+    
+    /* Variáveis do Livro */
+    --book-width: 35rem;
+    --book-height: 45rem;
+    --color-paper: #f9f7e7;
+    --color-spine: #211812;
+    --color-cover: #3f2f25;
+    --color-cover-dark: #35261d;
+    --color-text: #2c1d11;
+    --color-close-btn: #ff5722;
+    --shadow-light: rgba(0, 0, 0, 0.15);
+    --shadow-medium: rgba(0, 0, 0, 0.35);
+    --shadow-heavy: rgba(0, 0, 0, 0.6);
+    --shadow-inset: rgba(0, 0, 0, 0.08);
+    --transition-duration: 0.6s;
+    --transition-timing: cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    --transition-fast: 0.3s;
+    --border-radius: 5px;
+}
+    
+body {
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    background-color: var(--cor-fundo-geral);
+    color: #eee;
+    transition: background-color 1.5s ease;
+    cursor: default;
+}
+    
+body.iluminado {
+    background-color: var(--cor-fundo-aceso-suave);
+}
+    
+.hidden {
+    display: none;
+}

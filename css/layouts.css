@@ -1,0 +1,187 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow-y: auto;
+}
+    
+.lampada-container {
+    width: 100%;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 30vh;
+}
+    
+.quadro-interruptor {
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+    
+.message-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 600px;
+    z-index: 10;
+}
+    
+#light-object {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    z-index: 9999;
+}
+    
+#lantern-pendulum {
+    position: fixed;
+    top: 0;
+    right: 10%;
+    transform-origin: top center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 5;
+}
+    
+#lantern-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 120px;
+    height: 240px;
+}
+    
+.livro-miniatura {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotateY(-15deg) rotateX(5deg) scale(0.9);
+    width: calc(var(--book-width) / 6);
+    height: calc(var(--book-height) / 6);
+    z-index: 1000;
+}
+    
+.livro-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+}
+    
+.fechar-livro-modal {
+    position: absolute;
+    top: 2rem;
+    right: 3rem;
+    z-index: 1000;
+}
+    
+.livro-navegacao {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 500;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow-y: auto;
+}
+    
+.lamp-container {
+    width: 100%;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 30vh;
+}
+    
+.switch-frame {
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+    
+.message-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 600px;
+    z-index: 10;
+}
+    
+#light-object {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    z-index: 9999;
+}
+    
+#lantern-pendulum {
+    position: fixed;
+    top: 0;
+    right: 10%;
+    transform-origin: top center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 5;
+}
+    
+#lantern-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 120px;
+    height: 240px;
+}
+    
+.book-miniature {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 1000;
+}

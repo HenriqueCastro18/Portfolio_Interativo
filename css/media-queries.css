@@ -1,0 +1,348 @@
+@media (max-width: 768px) {
+    :root {
+        --book-height: min(90vh, 80vw);
+        --book-width: calc(var(--book-height) * 0.7777);
+    }
+
+    .livro-miniatura {
+        margin-bottom: 0;
+        top: 50%;
+        transform: translate(-50%, -50%) rotateY(-5deg) rotateX(2deg) scale(0.9);
+    }
+
+    .livro-pagina,
+    .capa-frontal,
+    .capa-traseira {
+        padding: clamp(0.8rem, 3.5vw, 1.5rem) clamp(1rem, 4.5vw, 2rem);
+    }
+
+    .titulo-livro {
+        font-size: clamp(1.8rem, 5vw, 2.2rem);
+        margin-bottom: auto;
+    }
+
+    .subtitulo-livro {
+        font-size: clamp(1.2rem, 3vw, 1.5rem);
+        margin-top: auto;
+    }
+
+    .capa-traseira .livro-conteudo .autor-bio {
+        font-size: clamp(1rem, 3.2vw, 1.3rem);
+        line-height: 1.5;
+        padding: 0 1rem;
+    }
+
+    .pagina-titulo {
+        font-size: clamp(1.1rem, 5vw, 1.5rem);
+        margin-bottom: 0.6rem;
+    }
+
+    .lista-sumario {
+        padding-left: clamp(10px, 3vw, 20px);
+    }
+
+    .lista-sumario li {
+        font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+        margin-bottom: 0.4rem;
+    }
+
+    .livro-pagina p {
+        font-size: clamp(0.8rem, 3.2vw, 1rem);
+        line-height: 1.4;
+        margin-bottom: 0.5rem;
+        text-indent: 1em;
+    }
+
+    .livro-pagina p:first-letter {
+        font-size: clamp(1.8rem, 6.5vw, 2.3rem);
+    }
+
+    .lista-competencias li {
+        font-size: clamp(0.8rem, 3vw, 1rem);
+    }
+
+    .fechar-livro-modal {
+        top: 0.8rem;
+        right: 0.8rem;
+        font-size: 2rem;
+    }
+
+    .livro-navegacao {
+        padding: 0.6rem 0.8rem;
+        font-size: 1.8rem;
+        width: 35px;
+        height: 35px;
+    }
+
+    .livro-navegacao.anterior {
+        left: 0.3rem;
+    }
+
+    .livro-navegacao.proximo {
+        right: 0.3rem;
+    }
+
+    #lantern-container {
+        width: clamp(80px, 12vw, 100px);
+        height: clamp(180px, 20vw, 200px);
+    }
+
+    .lantern-glass {
+        width: clamp(60px, 10vw, 70px);
+        height: clamp(80px, 15vw, 90px);
+    }
+
+    #lantern-pendulum {
+        right: 5%;
+    }
+
+    .lampada-container {
+        height: 250px;
+    }
+
+    .lampada {
+        width: 50px;
+        height: 80px;
+        margin-top: 50px;
+    }
+
+    .quadro-interruptor {
+        width: 80px;
+        height: 120px;
+        margin-bottom: 40px;
+    }
+
+    .botao-interruptor {
+        width: 50px;
+        height: 70px;
+    }
+
+    .quadro-certificado {
+        width: 80%;
+        margin: 10px auto;
+    }
+
+    .quadro-certificado::after {
+        display: none;
+    }
+
+    .galeria-certificados {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --book-height: min(95vh, 90vw);
+        --book-width: calc(var(--book-height) * 0.7777);
+    }
+
+    .livro-pagina,
+    .capa-frontal,
+    .capa-traseira {
+        padding: clamp(0.6rem, 3vw, 1rem) clamp(0.8rem, 3.5vw, 1.2rem);
+    }
+
+    .titulo-livro {
+        font-size: clamp(1.5rem, 4.5vw, 1.8rem);
+    }
+
+    .subtitulo-livro {
+        font-size: clamp(1rem, 3vw, 1.2rem);
+    }
+
+    .capa-traseira .livro-conteudo .autor-bio {
+        font-size: clamp(0.9rem, 3vw, 1.2rem);
+        line-height: 1.4;
+        padding: 0 0.5rem;
+    }
+
+    .pagina-titulo {
+        font-size: clamp(0.9rem, 4vw, 1.1rem);
+    }
+
+    .lista-sumario li {
+        font-size: clamp(0.75rem, 2.8vw, 0.9rem);
+        margin-bottom: 0.3rem;
+    }
+
+    .livro-pagina p {
+        font-size: clamp(0.7rem, 2.5vw, 0.85rem);
+        line-height: 1.2;
+        text-indent: 0.6em;
+    }
+
+    .livro-pagina p:first-letter {
+        font-size: clamp(1.5rem, 5vw, 1.8rem);
+    }
+
+    .lista-competencias li {
+        font-size: clamp(0.7rem, 2.5vw, 0.9rem);
+    }
+
+    .fechar-livro-modal {
+        font-size: 1.6rem;
+    }
+
+    .livro-navegacao {
+        font-size: 1.4rem;
+        width: 30px;
+        height: 30px;
+    }
+
+    .livro-navegacao.anterior {
+        left: 0.3rem;
+    }
+
+    .livro-navegacao.proximo {
+        right: 0.3rem;
+    }
+
+
+    #lantern-container {
+        width: clamp(70px, 15vw, 80px);
+        height: clamp(160px, 30vw, 180px);
+    }
+
+    .lantern-glass {
+        width: clamp(50px, 12vw, 60px);
+        height: clamp(70px, 20vw, 80px);
+    }
+
+    #lantern-pendulum {
+        right: 3%;
+    }
+
+    .lantern-chain {
+        height: 35vh;
+    }
+
+    .lampada-container {
+        height: 200px;
+    }
+
+    .lampada {
+        width: 40px;
+        height: 70px;
+        margin-top: 30px;
+    }
+
+    .quadro-interruptor {
+        width: 70px;
+        height: 100px;
+        margin-bottom: 30px;
+    }
+
+    .botao-interruptor {
+        width: 40px;
+        height: 60px;
+    }
+
+    .message-container {
+        font-size: 1.5em;
+    }
+
+    .quadro-certificado {
+        width: 80%;
+        margin: 10px auto;
+    }
+
+    .quadro-certificado::after {
+        display: none;
+    }
+
+    .galeria-certificados {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-height: 400px) {
+    :root {
+        --book-height: 90vh;
+        --book-width: calc(var(--book-height) * 0.7777);
+    }
+
+    .livro-pagina,
+    .capa-frontal,
+    .capa-traseira {
+        padding: 0.5rem 0.8rem;
+    }
+
+    .titulo-livro {
+        font-size: 0.9rem;
+        margin-bottom: auto;
+    }
+
+    .subtitulo-livro {
+        font-size: 0.6rem;
+        margin-top: auto;
+    }
+
+
+    .capa-traseira .livro-conteudo .autor-bio {
+        font-size: clamp(0.75rem, 3.2vw, 1rem);
+        line-height: 1.4;
+    }
+
+    .pagina-titulo {
+        font-size: 1rem;
+    }
+
+    .lista-sumario li {
+        font-size: 0.7rem;
+        margin-bottom: 0.2rem;
+    }
+
+    .livro-pagina p {
+        font-size: 0.65rem;
+        line-height: 1.1;
+        text-indent: 0.5em;
+    }
+
+    .livro-pagina p:first-letter {
+        font-size: 1.4rem;
+    }
+
+    .lista-competencias li {
+        font-size: 0.65rem;
+    }
+
+    .fechar-livro-modal {
+        top: 0.3rem;
+        right: 0.3rem;
+        font-size: 1.5rem;
+    }
+
+    .livro-navegacao {
+        font-size: 1.2rem;
+        width: 25px;
+        height: 25px;
+    }
+
+    #lantern-container {
+        height: clamp(120px, 30vh, 160px);
+        width: auto;
+    }
+
+    .lantern-glass {
+        height: clamp(60px, 20vh, 80px);
+    }
+
+    .lantern-chain {
+        height: 25vh;
+    }
+
+    .lampada-container {
+        height: 150px;
+    }
+
+    .quadro-interruptor {
+        height: 80px;
+    }
+
+    .botao-interruptor {
+        height: 50px;
+    }
+}

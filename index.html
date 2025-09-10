@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifoil</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <div class="message-container">
+        <p id="message-one" class="message"></p>
+    </div>
+
+    <div class="lampada-container">
+        <div id="lampada" class="lampada"></div>
+    </div>
+
+    <div class="quadro-interruptor">
+        <button id="interruptor" class="botao-interruptor"></button>
+    </div>
+
+    <div class="certificado-secao">
+        <div class="galeria-certificados">
+            <div class="quadro-certificado" data-id="certificado-1" data-tooltip="Certificado Arquitetura de Software">
+                <img src="./img/Arquitetura_de_Software.png" alt="Certificado 1">
+            </div>
+            <div class="quadro-certificado" data-id="certificado-2" data-tooltip="Certificado Tabela Dinâmica Excel">
+                <img src="./img/Tabela_Dinâmica_Excel.png" alt="Certificado 2">
+            </div>
+            <div class="quadro-certificado" data-id="certificado-3" data-tooltip="Certificado Segredos Excel">
+                <img src="./img/Segredos_Excel.png" alt="Certificado 3">
+            </div>
+            <div class="quadro-certificado" data-id="certificado-4" data-tooltip="Certificado HTML5 CSS3">
+                <img src="./img/HTML5_CSS3.png" alt="Certificado 4">
+            </div>
+            <div class="quadro-certificado" data-id="certificado-5" data-tooltip="Certificado Java_Basico">
+                <img src="./img/Java_Basico.png" alt="Certificado 5">
+            </div>
+        </div>
+    </div>
+
+    <div id="livro-miniatura" class="livro-miniatura">
+        <div class="livro-capa"></div>
+    </div>
+
+    <div id="livro-modal" class="livro-modal">
+        <span id="fechar-livro-modal" class="fechar-livro-modal">&times;</span>
+        <div id="livro-container" class="livro-container">
+            <div class="livro-pagina capa-frontal" data-pagina="0">
+                <div class="livro-conteudo capa-conteudo">
+                    <h2 class="titulo-livro">O Livro de Henrique Castro</h2>
+                    <h3 class="subtitulo-livro">Uma jornada escrita com curiosidade, dedicação e linhas de código.</h3>
+                </div>
+            </div>
+            <div class="livro-pagina pagina-esquerda" data-pagina="1">
+                <div class="livro-conteudo">
+                    <h3 class="pagina-titulo">Sumário</h3>
+                    <ul class="lista-sumario">
+                        <li>Capítulo I: Habilidades</li>
+                        <li>Capítulo II: Projetos</li>
+                        <li>Capítulo III: Experiência Profissional</li>
+                        <li>Capítulo IV: Formação e Conhecimento</li>
+                        <li>Capítulo V: Contato</li>
+                    </ul>
+                    <div class="pagina-numero">Página 1</div>
+                </div>
+            </div>
+            <div class="livro-pagina pagina-direita" data-pagina="2">
+                <div class="livro-conteudo pagina-capitulo">
+                    <h3 class="pagina-titulo">Capítulo I: Habilidades</h3>
+                    <p>
+                        Minhas habilidades técnicas e interpessoais, desenvolvidas ao longo da minha jornada acadêmica e em projetos práticos.
+                    </p>
+                    <h4 class="sub-pagina-titulo">Linguagens de Programação e Frameworks</h4>
+                    <ul class="lista-competencias">
+                        <li><strong><span class="destaque">Python</span>:</strong> Domínio no desenvolvimento de aplicações backend com <span class="destaque">Django</span> e na criação de interfaces gráficas com <span class="destaque">Tkinter</span> e <span class="destaque">Kivy</span>.</li>
+                        <li><strong><span class="destaque">C#</span> e <span class="destaque">Java</span>:</strong> Conhecimento em desenvolvimento de software e aplicação de padrões de design.</li>
+                        <li><strong><span class="destaque">JavaScript</span>:</strong> Experiência no desenvolvimento web com <span class="destaque">ReactJS</span> e projetos que utilizam <span class="destaque">HTML5</span> e <span class="destaque">CSS3</span>.</li>
+                    </ul>
+                    <h4 class="sub-pagina-titulo">Banco de Dados</h4>
+                    <ul class="lista-competencias">
+                        <li><strong><span class="destaque">SQLite</span>:</strong> Utilizado em projetos de controle financeiro.</li>
+                        <li><strong><span class="destaque">MySQL</span>:</strong> Experiência em estruturar e gerenciar dados de forma eficiente.</li>
+                    </ul>
+                    <h4 class="sub-pagina-titulo">Metodologias e Conceitos</h4>
+                    <ul class="lista-competencias">
+                        <li><strong><span class="destaque">Arquitetura de Software</span> e <span class="destaque">Design Patterns</span>:</strong> Aplicação de padrões como <span class="destaque">Singleton</span>, <span class="destaque">Template Method</span> e <span class="destaque">Repository</span> para criar código modular.</li>
+                        <li><strong><span class="destaque">Metodologias Ágeis</span>:</strong> Familiaridade com o framework Agile.</li>
+                    </ul>
+                    <div class="pagina-numero">Página 2</div>
+                </div>
+            </div>
+            <div class="livro-pagina pagina-esquerda" data-pagina="3">
+                <div class="livro-conteudo pagina-capitulo">
+                    <h3 class="pagina-titulo">Capítulo II: Projetos</h3>
+                    <h4 class="sub-pagina-titulo">Gerador de Receitas</h4>
+                    <p>
+                        Este é um projeto robusto, desenvolvido com o framework <span class="destaque">Django</span>, projetado para simplificar a busca e a organização de receitas. A plataforma se integra com a API <span class="destaque">TheMealDB</span> e permite a criação de um sistema completo de autenticação e gerenciamento de receitas.
+                    </p>
+                    <h4 class="sub-pagina-titulo">Gestor de Gastos</h4>
+                    <p>
+                        Aplicativo de controle financeiro pessoal, desenvolvido em <span class="destaque">Python</span> com <span class="destaque">Tkinter</span> e banco de dados <span class="destaque">SQLite</span>. Ele permite gerenciar gastos, organizando-os por data, valor, descrição e número de parcelas.
+                    </p>
+                    <h4 class="sub-pagina-titulo">Projeto Livraria</h4>
+                    <p>
+                        Desenvolvido para a disciplina de Design Patterns, este projeto utiliza o banco de dados <span class="destaque">MySQL</span> e aplica padrões de design como <span class="destaque">Singleton</span>, <span class="destaque">Template Method</span>, <span class="destaque">Repository</span>, <span class="destaque">Invoker</span> e <span class="destaque">Command</span> para adicionar, atualizar, remover e consultar dados sobre livros e alunos.
+                    </p>
+                    <div class="pagina-numero">Página 3</div>
+                </div>
+            </div>
+            <div class="livro-pagina pagina-direita" data-pagina="4">
+                <div class="livro-conteudo pagina-capitulo">
+                    <h3 class="pagina-titulo">Capítulo III: Experiência Profissional</h3>
+                    <p>
+                        Antes de entrar na área de TI, tive experiências que me ensinaram muito sobre disciplina e responsabilidade. Em 2021, trabalhei na **MAHEFarma**, cuidando do estoque, atendendo clientes e mantendo o ambiente sempre organizado. Foi lá que aprendi o verdadeiro significado de atenção aos detalhes, de trabalho em equipe e de empatia no atendimento.
+                    </p>
+                    <p>
+                        Mais tarde, como motorista de aplicativo, descobri como lidar com diferentes pessoas, situações imprevisíveis e a importância de se adaptar rapidamente. Essas experiências me prepararam para desafios maiores, ensinando a resolver problemas, ser paciente e me comunicar melhor.
+                    </p>
+                    <div class="pagina-numero">Página 4</div>
+                </div>
+            </div>
+            <div class="livro-pagina pagina-esquerda" data-pagina="5">
+                <div class="livro-conteudo pagina-capitulo">
+                    <h3 class="pagina-titulo">Capítulo IV: Formação e Conhecimento</h3>
+                    <p>
+                        Minha formação não se limita à universidade. Sempre busquei aprender mais por conta própria. Além da graduação em Engenharia de Software na **UMC**, concluí certificações importantes como <span class="destaque">HTML5 e CSS3</span>, <span class="destaque">Arquitetura de Software</span>, <span class="destaque">Java Básico</span> e cursos avançados de <span class="destaque">Excel</span>. Também me aprofundei no desenvolvimento Full Stack com o curso <span class="destaque">B7Web</span>.
+                    </p>
+                    <p>
+                        Cada projeto que criei foi um laboratório pessoal: cometi erros, corrigi falhas, melhorei e evoluí. Programar para mim não é só uma profissão, é uma forma de contar histórias através de sistemas, de resolver problemas reais e de dar vida a ideias.
+                    </p>
+                    <div class="pagina-numero">Página 5</div>
+                </div>
+            </div>
+            <div class="livro-pagina pagina-direita" data-pagina="6">
+                <div class="livro-conteudo">
+                    <div class="livro-conteudo-interno">
+                        <h3 class="pagina-titulo">Capítulo V: Contato</h3>
+                        <ul class="lista-competencias">
+                            <li>
+                                <strong>Tel:</strong> <a href="tel:+5511932011590">+55 (11) 93201-1590</a>
+                            </li>
+                            <li>
+                                <strong>E-mail:</strong> <a href="mailto:hccastro04@gmail.com">hccastro04@gmail.com</a>
+                            </li>
+                            <li>
+                                <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/henrique-castro-b13798345" target="_blank">Henrique Castro</a>
+                            </li>
+                            <li>
+                                <strong>GitHub:</strong> <a href="https://github.com/HenriqueCastro18" target="_blank">Henrique Castro18</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="pagina-numero">Página 6</div>
+                </div>
+            </div>
+            <div class="livro-pagina capa-traseira" data-pagina="7">
+                <div class="livro-conteudo">
+                    <p>
+                        Mais do que linhas de código, esta é a história de uma jornada movida pela curiosidade e disciplina. De desafios práticos que lapidaram o pensamento analítico a um mergulho profundo na Engenharia de Software, cada passo foi uma preparação para o futuro. Este livro é um convite para conhecer um profissional em formação, pronto para transformar ideias em soluções reais, com a dedicação e o foco que o trouxeram até aqui.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <button id="livro-anterior" class="livro-navegacao anterior">&#10094;</button>
+        <button id="livro-proximo" class="livro-navegacao proximo">&#10095;</button>
+    </div>
+
+    <div id="light-object">
+        <div class="flame"></div>
+        <div class="candle-body"></div>
+        <div class="candle-base"></div>
+    </div>
+
+    <div id="lantern-pendulum">
+        <div class="lantern-chain"></div>
+        <div id="lantern-container">
+            <div class="lantern-handle"></div>
+            <div class="lantern-top"></div>
+            <div class="lantern-glass">
+                <div class="lantern-flame"></div>
+            </div>
+            <div class="lantern-base"></div>
+        </div>
+    </div>
+
+    <div id="modalCertificado" class="modal-certificado">
+        <span class="fechar-modal">&times;</span>
+        <img class="conteudo-modal" id="imagemModal">
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

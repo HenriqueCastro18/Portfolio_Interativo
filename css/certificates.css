@@ -1,0 +1,135 @@
+.certificado-secao {
+  display: none;
+  position: absolute;
+  top: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-family: sans-serif;
+  padding-bottom: 100px;
+}
+
+.galeria-certificados {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap; 
+  gap: 20px;
+  padding: 0 10px; 
+}
+
+.quadro-certificado {
+  position: relative;
+  width: 45%;
+  max-width: 149px;
+  height: 106px;
+  background-color: #1a1a1a;
+  border: 3px solid #666;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+  transition: transform 0.5s ease, opacity 0.5s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+  transform: translateY(50px);
+  opacity: 0;
+  padding: 10px;
+}
+
+.quadro-certificado::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 2px solid #8B4513;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  z-index: 1;
+}
+
+
+.quadro-certificado:hover {
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+  transform: translateY(-5px) scale(1.05);
+}
+
+.quadro-certificado.visivel {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.quadro-certificado img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.quadro-certificado::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8em;
+  white-space: nowrap;
+  opacity: 0;
+  transition: bottom 0.3s ease, opacity 0.3s ease;
+}
+
+.quadro-certificado:hover::after {
+  bottom: 10px;
+  opacity: 1;
+}
+
+
+.modal-certificado {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+  align-items: center;
+  justify-content: center;
+}
+
+.conteudo-modal {
+  margin: auto;
+  display: block;
+  width: 90%; 
+  max-width: 800px;
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0)
+  }
+  to {
+    transform: scale(1)
+  }
+}
+
+.fechar-modal {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+}
