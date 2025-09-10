@@ -11,7 +11,7 @@ Olá\! Este projeto é a minha forma de apresentar minhas habilidades de desenvo
 ## 🕹️ Funcionalidades Principais
 
   * **Lâmpada Interativa**: O usuário começa em um ambiente escuro e precisa acender a luz para revelar o cenário.
-  * **Drag-and-Drop**: O objeto de luz (vela) pode ser arrastado e solto sobre o lampião, ativando a próxima fase do jogo e iluminando o ambiente.
+  * **Drag-and-Drop**: O objeto de luz (vela) pode ser arrastado e soltar sobre o lampião, ativando a próxima fase do jogo e iluminando o ambiente.
   * **Pêndulo com Física Realista**: O lampião balança com uma física baseada em cálculos de pêndulo, respondendo aos toques e movimentos do usuário.
   * **Efeito de Máquina de Escrever**: Mensagens de texto aparecem gradualmente, guiando o usuário pela história do ambiente.
   * **Livro Interativo**: Um livro pode ser aberto, permitindo que o usuário navegue por diferentes páginas para ver minha biografia, competências e detalhes de contato.
